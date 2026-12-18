@@ -1,0 +1,54 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+citadel.db-shm
+citadel.db-wal
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Test and coverage output
+.coverage
+.coverage.*
+htmlcov/
+pytest.xml
+coverage.xml
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Local application data
+chroma_db/
+*.db
+*.sqlite3
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+data/
+.hf_cache/
+citadel/domain/__pycache__/interfaces.cpython-314.pyc
+citadel/domain/__pycache__/models.cpython-314.pyc
+citadel/services/__pycache__/ingestion_service.cpython-314.pyc
