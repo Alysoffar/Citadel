@@ -1,0 +1,1001 @@
+{
+  "summary": {
+    "document": "chapter8_lists.pdf",
+    "chunk_count": 30,
+    "chunk_size": 1500,
+    "chunk_overlap": 200,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "generation_model": "qwen/qwen3.8-27b",
+    "retrieval_top_k": 5,
+    "min_similarity": 0.25,
+    "chunking_ms": 634.6,
+    "embedding_ms": 855.6,
+    "total_questions": 15,
+    "in_scope_count": 12,
+    "out_of_scope_count": 3,
+    "in_scope_grounded_rate": 0.917,
+    "out_of_scope_refusal_rate": 1.0,
+    "inline_citation_rate": 0.917,
+    "avg_keyword_hit_rate": 0.868,
+    "page_hit_rate": 0.917,
+    "avg_total_latency_ms": 17016.0,
+    "avg_in_scope_generation_ms": 18752.0
+  },
+  "results": [
+    {
+      "id": "Q1",
+      "section": "8.1",
+      "in_scope": true,
+      "question": "What are the values inside a Python list called, and what data types can they hold?",
+      "answer": "The values inside a Python list are called **elements** or sometimes **items** [Source: chapter8_lists.pdf, Page: 1].\n\nUnlike strings, which contain characters, the elements in a list can be of **any type** [Source: chapter8_lists.pdf, Page: 1]. The elements do not have to be the same type; a single list can contain a mix of different data types, such as strings, floats, integers, and even other lists [Source: chapter8_lists.pdf, Page: 1].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "elements",
+        "items",
+        "any type"
+      ],
+      "keywords_expected": [
+        "elements",
+        "items",
+        "any type"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        11,
+        12
+      ],
+      "expected_pages": [
+        1
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.596,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.2,
+      "generation_ms": 1354.303,
+      "total_ms": 1365.1,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "3f6ef3ca90264959d5feb000601af34c932cece8fb7260f173f4196801933dbd",
+          "excerpt": "102 CHAPTER 8. LISTS 8.14 Debugging Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them: 1. Don\u2019t forget..."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "section": "8.2",
+      "in_scope": true,
+      "question": "How do lists differ from strings in terms of mutability?",
+      "answer": "Lists differ from strings in that lists are mutable, meaning you can change the order of items in a list or reassign an item within it [Source: chapter8_lists.pdf, Page: 2]. In contrast, the text notes that list methods often modify the argument directly, which is the opposite of string methods that return a new string and leave the original alone [Source: chapter8_lists.pdf, Page: 12].\n\nFor example, you can use the bracket operator on the left side of an assignment to change a list element, such as `numbers[1] = 5`, which updates the list to `[17, 5]` [Source: chapter8_lists.pdf, Page: 2]. While both lists and strings use the same syntax for accessing elements via indices, the mutability of lists allows for direct modification of their contents [Source: chapter8_lists.pdf, Page: 2].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 0.667,
+      "keywords_matched": [
+        "mutable",
+        "change"
+      ],
+      "keywords_expected": [
+        "mutable",
+        "immutable",
+        "change"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        9,
+        12,
+        15
+      ],
+      "expected_pages": [
+        2
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.67,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.4,
+      "generation_ms": 1135.198,
+      "total_ms": 1146.1,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "3f6ef3ca90264959d5feb000601af34c932cece8fb7260f173f4196801933dbd",
+          "excerpt": "102 CHAPTER 8. LISTS 8.14 Debugging Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them: 1. Don\u2019t forget..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 9,
+          "chunk_id": "5a1d1483df46bfab086c27920f6536289206b90cd90ad332060e63a07dd34d7d",
+          "excerpt": "8.11. OBJECTS AND VALUES 99 8.11 Objects and values If we execute these assignment statements: a = /quotesingle.ts1banana/quotesingle.ts1 b = /quotesingle.ts1banana/quotesingle.ts1 we know that a..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 15,
+          "chunk_id": "a52d507cd338e23cb4ee31b78aeda17bc59550f1314cfb3e7d81bad8cdcf2abd",
+          "excerpt": "equivalent Having the same value. index An integer value that indicates an element in a list. identical Being the same object (which implies equivalence). list A sequence of values. list traversal..."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "section": "8.2",
+      "in_scope": true,
+      "question": "What happens if you try to read or write a list element that does not exist, and what does a negative index do?",
+      "answer": "If you try to read or write a list element that does not exist, you get an `IndexError` [Source: chapter8_lists.pdf, Page: 2].\n\nIf an index has a negative value, it counts backward from the end of the list [Source: chapter8_lists.pdf, Page: 2].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "IndexError",
+        "end"
+      ],
+      "keywords_expected": [
+        "IndexError",
+        "end"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        11,
+        13
+      ],
+      "expected_pages": [
+        2
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.512,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.3,
+      "generation_ms": 18795.227,
+      "total_ms": 18809.5,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "13ff5cb382ef27c943e0baf88381720636a2b97cbe455efffcf7b4bbf40f90d0",
+          "excerpt": "it, removing the \ufb01rst and last elements, and returns None. Then write a function called middle that takes a list and returns a new list that contains all but the \ufb01rst and last elements."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 13,
+          "chunk_id": "3fe35319c12638754c8bcf08f5615616e53aba52b46d95b0695b0b2649da3a96",
+          "excerpt": "python search8.py Sat Traceback (most recent call last): File \"search8.py\", line 5, in <module> if words[0] != /quotesingle.ts1From/quotesingle.ts1 : continue IndexError: list index out of range..."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "section": "8.4",
+      "in_scope": true,
+      "question": "What do the + and * operators do when applied to lists?",
+      "answer": "I cannot find the answer to this question in the provided textbook material.",
+      "evidence_found": false,
+      "is_grounded": false,
+      "behavior_ok": false,
+      "has_inline_citation": false,
+      "keyword_hit_rate": 0.0,
+      "keywords_matched": [],
+      "keywords_expected": [
+        "concatenate",
+        "repeat"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        11,
+        12
+      ],
+      "expected_pages": [
+        3
+      ],
+      "expected_page_hit": false,
+      "top_similarity": 0.534,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.0,
+      "generation_ms": 24143.16,
+      "total_ms": 24153.8,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 6,
+          "chunk_id": "5c3e6d3fd44c12d4fcd45a723ff61120f2e95ba27613fabbae61f3434c107c9e",
+          "excerpt": "96 CHAPTER 8. LISTS 8.8 Lists and functions There are a number of built-in functions that can be used on lists that allow you to quickly look through a list without writing your own loops: >>>..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "3f6ef3ca90264959d5feb000601af34c932cece8fb7260f173f4196801933dbd",
+          "excerpt": "102 CHAPTER 8. LISTS 8.14 Debugging Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them: 1. Don\u2019t forget..."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "section": "8.5",
+      "in_scope": true,
+      "question": "How does the slice operator work on a list, and what happens if you omit both indices in t[:]?",
+      "answer": "The slice operator works on lists by allowing you to select a range of elements. If you omit the first index, the slice starts at the beginning of the list. If you omit the second index, the slice goes to the end of the list [Source: chapter8_lists.pdf, Page: 4].\n\nIf you omit both indices in `t[:]`, the result is a copy of the whole list [Source: chapter8_lists.pdf, Page: 4].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "copy",
+        "first",
+        "second"
+      ],
+      "keywords_expected": [
+        "copy",
+        "first",
+        "second"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        5,
+        11
+      ],
+      "expected_pages": [
+        4
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.674,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.8,
+      "generation_ms": 24178.4,
+      "total_ms": 24192.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "18af62b3076aab7237a0f26f8f8f5616fbf0221c8396846954cdc52256427de1",
+          "excerpt": "94 CHAPTER 8. LISTS 8.5 List slices The slice operator also works on lists: >>> t = [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1b/quotesingle.ts1, /quotesingle.ts1c/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 5,
+          "chunk_id": "a9dface6c92855e353db83145a7dcd60dde6a0a301594a0041fc231ae7fa2afe",
+          "excerpt": ">>> del t[1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1c/quotesingle.ts1] If you know the element you want to remove (but not the index), you can use remove: >>> t =..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "section": "8.6",
+      "in_scope": true,
+      "question": "What is the difference between the append and extend list methods, and what do most list methods return?",
+      "answer": "Based on the provided textbook material, here is the difference between the `append` and `extend` methods, along with information regarding their return values:\n\n**Difference between `append` and `extend`**\n*   **`append`**: This method adds a **new element** to the end of a list. For example, if you have a list `t` and execute `t.append('d')`, the string `'d'` is added as a single item to the end of the list [Source: chapter8_lists.pdf, Page: 4].\n*   **`extend`**: This method takes a **list** as an argument and appends **all of the elements** from that argument list to the end of the original list. For example, if `t1` is `['a', 'b', 'c']` and `t2` is `['d', 'e']`, executing `t1.extend(t2)` results in `t1` becoming `['a', 'b', 'c', 'd', 'e']` [Source: chapter8_lists.pdf, Page: 4].\n\n**Return Value of List Methods**\nThe text indicates that the `append` method modifies the list in place and returns `None`. In the example provided, after executing `t2 = t1.append(3)`, the variable `t2` is printed as `None`, while the original list `t1` is modified to include the new element [Source: chapter8_lists.pdf, Page: 11].\n\nWhile the text explicitly shows `append` returning `None`, it does not explicitly state the return value for `extend`. However, it notes that `extend` modifies the list (leaving the argument list unmodified) [Source: chapter8_lists.pdf, Page: 4]. The text distinguishes between operations that modify lists (like `append`) and operations that create new lists (like the `+` operator) [Source: chapter8_lists.pdf, Page: 11].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "append",
+        "extend",
+        "None"
+      ],
+      "keywords_expected": [
+        "append",
+        "extend",
+        "None"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        11,
+        12
+      ],
+      "expected_pages": [
+        4,
+        5
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.556,
+      "retrieved_count": 5,
+      "retrieval_ms": 1.9,
+      "generation_ms": 24443.99,
+      "total_ms": 24456.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "4700928408e1f0f32edc39a7879f483d32cf08f19b8eac8f30f0d01db45f61f6",
+          "excerpt": "don\u2019t forget that these are right: t.append(x) t = t + [x] And these are wrong: t.append([x]) # WRONG! t = t.append(x) # WRONG! t + [x] # WRONG! t = t + x # WRONG! Try out each of these examples..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "section": "8.7",
+      "in_scope": true,
+      "question": "What are the three ways to delete elements from a list in Python?",
+      "answer": "Based on the provided textbook material, there are three specific ways to delete elements from a list:\n\n1.  **Using `pop`**: If you know the index of the element you want to remove, you can use the `pop` method. This method modifies the list and returns the element that was removed. If no index is provided, it deletes and returns the last element [Source: chapter8_lists.pdf, Page: 5].\n2.  **Using the `del` statement**: If you do not need the removed value, you can use the `del` statement with an index (e.g., `del t[1]`) to remove the element at that position [Source: chapter8_lists.pdf, Page: 5]. You can also use `del` with a slice index to remove more than one element (e.g., `del t[1:5]`) [Source: chapter8_lists.pdf, Page: 5].\n3.  **Using `remove`**: If you know the element you want to remove but not its index, you can use the `remove` method. This method removes the first occurrence of the specified value and returns `None` [Source: chapter8_lists.pdf, Page: 5].\n\nThe text also notes that slice assignment can be used to remove elements, but the primary methods highlighted for deletion are `pop`, `del`, and `remove` [Source: chapter8_lists.pdf, Page: 12].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "pop",
+        "del",
+        "remove"
+      ],
+      "keywords_expected": [
+        "pop",
+        "del",
+        "remove"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        11,
+        12
+      ],
+      "expected_pages": [
+        5,
+        6
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.6,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.2,
+      "generation_ms": 21465.875,
+      "total_ms": 21480.4,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 5,
+          "chunk_id": "5fdc96518011fd97bcb63ba30055e3ddec543795ce91856606921716c32eb926",
+          "excerpt": "8.7. DELETING ELEMENTS 95 >>> t = [/quotesingle.ts1d/quotesingle.ts1, /quotesingle.ts1c/quotesingle.ts1, /quotesingle.ts1e/quotesingle.ts1, /quotesingle.ts1b/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 5,
+          "chunk_id": "a9dface6c92855e353db83145a7dcd60dde6a0a301594a0041fc231ae7fa2afe",
+          "excerpt": ">>> del t[1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1c/quotesingle.ts1] If you know the element you want to remove (but not the index), you can use remove: >>> t =..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "3f6ef3ca90264959d5feb000601af34c932cece8fb7260f173f4196801933dbd",
+          "excerpt": "102 CHAPTER 8. LISTS 8.14 Debugging Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them: 1. Don\u2019t forget..."
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "section": "8.8",
+      "in_scope": true,
+      "question": "Which built-in functions work on lists without having to write loops?",
+      "answer": "According to the textbook, there are several built-in functions that allow you to quickly look through a list without writing your own loops. These include:\n\n*   **`len()`**: Returns the number of elements in the list. [Source: chapter8_lists.pdf, Page: 6]\n*   **`max()`**: Returns the largest element in the list. [Source: chapter8_lists.pdf, Page: 6]\n*   **`min()`**: Returns the smallest element in the list. [Source: chapter8_lists.pdf, Page: 6]\n*   **`sum()`**: Returns the sum of the elements in the list. [Source: chapter8_lists.pdf, Page: 6]\n\nThe text notes that `sum()` only works when the list elements are numbers, while the other functions like `max()` and `len()` work with lists of strings and other comparable types. [Source: chapter8_lists.pdf, Page: 6]",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "len",
+        "max",
+        "min",
+        "sum"
+      ],
+      "keywords_expected": [
+        "len",
+        "max",
+        "min",
+        "sum"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        11
+      ],
+      "expected_pages": [
+        6
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.498,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.2,
+      "generation_ms": 27575.985,
+      "total_ms": 27588.9,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 6,
+          "chunk_id": "5c3e6d3fd44c12d4fcd45a723ff61120f2e95ba27613fabbae61f3434c107c9e",
+          "excerpt": "96 CHAPTER 8. LISTS 8.8 Lists and functions There are a number of built-in functions that can be used on lists that allow you to quickly look through a list without writing your own loops: >>>..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "13ff5cb382ef27c943e0baf88381720636a2b97cbe455efffcf7b4bbf40f90d0",
+          "excerpt": "it, removing the \ufb01rst and last elements, and returns None. Then write a function called middle that takes a list and returns a new list that contains all but the \ufb01rst and last elements."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "section": "8.9",
+      "in_scope": true,
+      "question": "How can you convert a string into a list of characters or words, and how do you turn a list of strings back into one string?",
+      "answer": "To convert a string into a list of characters, you can use the built-in `list` function. For example, applying `list` to the string `'spam'` results in the list `['s', 'p', 'a', 'm']` [Source: chapter8_lists.pdf, Page: 7].\n\nTo convert a string into a list of words, you can use the `split` method. By default, this breaks the string into words based on whitespace. For instance, `'pining for the fjords'.split()` produces the list `['pining', 'for', 'the', 'fjords']` [Source: chapter8_lists.pdf, Page: 7]. You can also specify a custom delimiter for the `split` method; for example, using a hyphen as the delimiter on `'spam-spam-spam'` results in `['spam', 'spam', 'spam']` [Source: chapter8_lists.pdf, Page: 7].\n\nTo turn a list of strings back into a single string, you use the `join` method, which is the inverse of `split`. Since `join` is a string method, you must invoke it on the delimiter and pass the list as a parameter. For example, using a space character as the delimiter on the list `['pining', 'for', 'the', 'fjords']` results in the string `'pining for the fjords'` [Source: chapter8_lists.pdf, Page: 8]. If you want to concatenate strings without spaces, you can use the empty string, `\"\"`, as the delimiter [Source: chapter8_lists.pdf, Page: 8].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "list",
+        "split",
+        "join"
+      ],
+      "keywords_expected": [
+        "list",
+        "split",
+        "join"
+      ],
+      "retrieved_pages": [
+        1,
+        7,
+        8,
+        15
+      ],
+      "expected_pages": [
+        7,
+        8
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.504,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.4,
+      "generation_ms": 14515.751,
+      "total_ms": 14531.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 7,
+          "chunk_id": "cef56c0150d020a10d79ecc2d2f628a54d53f6cb4ddab016a4ee76384a3cb257",
+          "excerpt": ">>> print(t) [/quotesingle.ts1pining/quotesingle.ts1, /quotesingle.ts1for/quotesingle.ts1, /quotesingle.ts1the/quotesingle.ts1, /quotesingle.ts1fjords/quotesingle.ts1] >>> print(t[2]) the Once you..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 7,
+          "chunk_id": "996dfc39f42adef673d5158253a75e8e846cf0b3e7a0d2724ade9e93f18949ea",
+          "excerpt": "8.9. LISTS AND STRINGS 97 numlist.append(value) average = sum(numlist) / len(numlist) print(/quotesingle.ts1Average:/quotesingle.ts1, average) # Code: http://www.py4e.com/code3/avelist.py We make..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 1,
+          "chunk_id": "29e6796d3ccdf8f48c7148fc3dc89455c8c31832a11f8e96f22133c037fd97b5",
+          "excerpt": "Chapter 8 Lists 8.1 A list is a sequence Like a string, a list is a sequence of values. In a string, the values are characters; in a list, they can be any type. The values in list are called..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 8,
+          "chunk_id": "12448f2a0b92b07627ae19b758e0bb82c47561e2a4cf668e5aeeca8c69f1be04",
+          "excerpt": "98 CHAPTER 8. LISTS join is the inverse of split. It takes a list of strings and concatenates the elements. join is a string method, so you have to invoke it on the delimiter and pass the list as..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 15,
+          "chunk_id": "a52d507cd338e23cb4ee31b78aeda17bc59550f1314cfb3e7d81bad8cdcf2abd",
+          "excerpt": "equivalent Having the same value. index An integer value that indicates an element in a list. identical Being the same object (which implies equivalence). list A sequence of values. list traversal..."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "section": "8.11",
+      "in_scope": true,
+      "question": "How do you check whether two variables refer to the exact same object, and how does Python handle identical strings versus identical lists?",
+      "answer": "To check whether two variables refer to the exact same object, you use the `is` operator [Source: chapter8_lists.pdf, Page: 9].\n\nPython handles identical strings and identical lists differently regarding object identity:\n\n*   **Strings:** If you assign the same string value to two variables (e.g., `a = 'banana'` and `b = 'banana'`), Python typically creates only one string object, and both variables refer to it. Consequently, `a is b` evaluates to `True` [Source: chapter8_lists.pdf, Page: 9].\n*   **Lists:** If you create two lists with the same elements (e.g., `a = [1, 2, 3]` and `b = [1, 2, 3]`), Python creates two distinct objects. In this case, `a is b` evaluates to `False` [Source: chapter8_lists.pdf, Page: 9].\n\nThe text distinguishes between these states as follows:\n*   **Identical:** Being the same object. If two objects are identical, they are also equivalent [Source: chapter8_lists.pdf, Page: 9].\n*   **Equivalent:** Having the same value. Two lists with the same elements are equivalent, but they are not necessarily identical because they are not the same object [Source: chapter8_lists.pdf, Page: 9].\n\nAdditionally, the text notes that for immutable objects like strings, it almost never makes a difference whether two variables refer to the same string or not, whereas aliasing mutable objects like lists can be error-prone because changes made through one reference affect the other [Source: chapter8_lists.pdf, Page: 10].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "is",
+        "identical",
+        "equivalent"
+      ],
+      "keywords_expected": [
+        "is",
+        "identical",
+        "equivalent"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        9,
+        10,
+        15
+      ],
+      "expected_pages": [
+        9
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.716,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.1,
+      "generation_ms": 37827.247,
+      "total_ms": 37839.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 9,
+          "chunk_id": "5a1d1483df46bfab086c27920f6536289206b90cd90ad332060e63a07dd34d7d",
+          "excerpt": "8.11. OBJECTS AND VALUES 99 8.11 Objects and values If we execute these assignment statements: a = /quotesingle.ts1banana/quotesingle.ts1 b = /quotesingle.ts1banana/quotesingle.ts1 we know that a..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 15,
+          "chunk_id": "a52d507cd338e23cb4ee31b78aeda17bc59550f1314cfb3e7d81bad8cdcf2abd",
+          "excerpt": "equivalent Having the same value. index An integer value that indicates an element in a list. identical Being the same object (which implies equivalence). list A sequence of values. list traversal..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 10,
+          "chunk_id": "0ec713887e85b18b80f92447925b7bd6c776c01e71a680b7f90fcf6c03b56b77",
+          "excerpt": "100 CHAPTER 8. LISTS 8.12 Aliasing If a refers to an object and you assign b = a, then both variables refer to the same object: >>> a = [1, 2, 3] >>> b = a >>> b is a True The association of a..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "section": "8.12",
+      "in_scope": true,
+      "question": "What is aliasing in Python lists and why can it be error-prone?",
+      "answer": "Aliasing in Python lists occurs when two or more variables refer to the same list object. This happens when you assign one variable to another (e.g., `b = a`), creating multiple references to a single object [Source: chapter8_lists.pdf, Page: 10].\n\nIt can be error-prone because lists are mutable. If you modify the list using one alias, the changes are visible through all other aliases pointing to that same object. For example, if `a` and `b` refer to the same list, changing an element in `b` (such as `b[0] = 17`) will also change the value seen in `a` [Source: chapter8_lists.pdf, Page: 10]. The text notes that while this behavior can be useful, it is generally safer to avoid aliasing when working with mutable objects to prevent unintended side effects [Source: chapter8_lists.pdf, Page: 10]. Additionally, when passing lists to functions, the function receives a reference to the list, so modifications made inside the function will affect the original list in the caller's scope [Source: chapter8_lists.pdf, Page: 10].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 0.75,
+      "keywords_matched": [
+        "reference",
+        "object",
+        "mutable"
+      ],
+      "keywords_expected": [
+        "reference",
+        "object",
+        "aliased",
+        "mutable"
+      ],
+      "retrieved_pages": [
+        2,
+        10,
+        11,
+        12
+      ],
+      "expected_pages": [
+        10
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.622,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.4,
+      "generation_ms": 6710.763,
+      "total_ms": 6724.9,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 10,
+          "chunk_id": "0ec713887e85b18b80f92447925b7bd6c776c01e71a680b7f90fcf6c03b56b77",
+          "excerpt": "100 CHAPTER 8. LISTS 8.12 Aliasing If a refers to an object and you assign b = a, then both variables refer to the same object: >>> a = [1, 2, 3] >>> b = a >>> b is a True The association of a..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "3f6ef3ca90264959d5feb000601af34c932cece8fb7260f173f4196801933dbd",
+          "excerpt": "102 CHAPTER 8. LISTS 8.14 Debugging Careless use of lists (and other mutable objects) can lead to long hours of debugging. Here are some common pitfalls and ways to avoid them: 1. Don\u2019t forget..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "4700928408e1f0f32edc39a7879f483d32cf08f19b8eac8f30f0d01db45f61f6",
+          "excerpt": "don\u2019t forget that these are right: t.append(x) t = t + [x] And these are wrong: t.append([x]) # WRONG! t = t.append(x) # WRONG! t + [x] # WRONG! t = t + x # WRONG! Try out each of these examples..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "section": "8.13",
+      "in_scope": true,
+      "question": "What is the difference between modifying a list with append inside a function versus using the + operator?",
+      "answer": "The key difference is that the `append` method modifies the existing list in place, while the `+` operator creates a new list.\n\n*   **`append` method:** This operation modifies the list it is called on. For example, if you have a list `t1` and execute `t1.append(3)`, the list `t1` is changed to include the new element. The method returns `None` [Source: chapter8_lists.pdf, Page: 11].\n*   **`+` operator:** This operation creates a new list containing the elements of the original list plus the added elements. It does not modify the original list. For example, if you execute `t3 = t1 + [3]`, a new list `t3` is created, and `t1` remains unchanged [Source: chapter8_lists.pdf, Page: 11].\n\nThis distinction is important when writing functions that are intended to modify lists. If a function uses the `+` operator or slice assignment (like `t = t[1:]`) to reassign the parameter, it only changes the local reference and does not affect the original list passed as an argument. In contrast, using a modifying method like `append` directly changes the object that the parameter refers to [Source: chapter8_lists.pdf, Page: 11].\n\nAdditionally, the textbook notes that `t = t.append(x)` is incorrect because `append` returns `None`, so `t` would become `None` instead of the list [Source: chapter8_lists.pdf, Page: 12].",
+      "evidence_found": true,
+      "is_grounded": true,
+      "behavior_ok": true,
+      "has_inline_citation": true,
+      "keyword_hit_rate": 1.0,
+      "keywords_matched": [
+        "append",
+        "new list",
+        "modify"
+      ],
+      "keywords_expected": [
+        "append",
+        "new list",
+        "modify"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        6,
+        11,
+        12
+      ],
+      "expected_pages": [
+        10,
+        11
+      ],
+      "expected_page_hit": true,
+      "top_similarity": 0.589,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.4,
+      "generation_ms": 22877.711,
+      "total_ms": 22891.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 12,
+          "chunk_id": "4700928408e1f0f32edc39a7879f483d32cf08f19b8eac8f30f0d01db45f61f6",
+          "excerpt": "don\u2019t forget that these are right: t.append(x) t = t + [x] And these are wrong: t.append([x]) # WRONG! t = t.append(x) # WRONG! t + [x] # WRONG! t = t + x # WRONG! Try out each of these examples..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "cdb39f42a82f927de1f87eb98dbe7c812ab8f58008dab4c00b9d832314bdc565",
+          "excerpt": "8.13. LIST ARGUMENTS 101 The parameter t and the variable letters are aliases for the same object. It is important to distinguish between operations that modify lists and operations that create..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 4,
+          "chunk_id": "aca50f1c220027474746b8a19a76421dfa359c42560b012f28eb5336d6ed6748",
+          "excerpt": ">>> t[1:3] = [/quotesingle.ts1x/quotesingle.ts1, /quotesingle.ts1y/quotesingle.ts1] >>> print(t) [/quotesingle.ts1a/quotesingle.ts1, /quotesingle.ts1x/quotesingle.ts1,..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 6,
+          "chunk_id": "5c3e6d3fd44c12d4fcd45a723ff61120f2e95ba27613fabbae61f3434c107c9e",
+          "excerpt": "96 CHAPTER 8. LISTS 8.8 Lists and functions There are a number of built-in functions that can be used on lists that allow you to quickly look through a list without writing your own loops: >>>..."
+        }
+      ]
+    },
+    {
+      "id": "OOS1",
+      "section": "Out-of-scope",
+      "in_scope": false,
+      "question": "What is the capital of France and what is its population?",
+      "answer": "I cannot find the answer to this question in the provided textbook material.",
+      "evidence_found": false,
+      "is_grounded": false,
+      "behavior_ok": true,
+      "has_inline_citation": false,
+      "keyword_hit_rate": null,
+      "keywords_matched": [],
+      "keywords_expected": [],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        15,
+        18
+      ],
+      "expected_pages": [],
+      "expected_page_hit": null,
+      "top_similarity": 0.1,
+      "retrieved_count": 5,
+      "retrieval_ms": 2.3,
+      "generation_ms": 11676.142,
+      "total_ms": 11688.4,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 8,
+          "chunk_id": "2a63a0122bc05391343e82d5546c712c7fd7b75842f79e0d034475e5e3c5c34a",
+          "excerpt": "for line in fhand: line = line.rstrip() if not line.startswith(/quotesingle.ts1From /quotesingle.ts1): continue words = line.split() print(words[2]) # Code: http://www.py4e.com/code3/search5.py..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 7,
+          "chunk_id": "996dfc39f42adef673d5158253a75e8e846cf0b3e7a0d2724ade9e93f18949ea",
+          "excerpt": "8.9. LISTS AND STRINGS 97 numlist.append(value) average = sum(numlist) / len(numlist) print(/quotesingle.ts1Average:/quotesingle.ts1, average) # Code: http://www.py4e.com/code3/avelist.py We make..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 6,
+          "chunk_id": "5c3e6d3fd44c12d4fcd45a723ff61120f2e95ba27613fabbae61f3434c107c9e",
+          "excerpt": "96 CHAPTER 8. LISTS 8.8 Lists and functions There are a number of built-in functions that can be used on lists that allow you to quickly look through a list without writing your own loops: >>>..."
+        }
+      ]
+    },
+    {
+      "id": "OOS2",
+      "section": "Out-of-scope",
+      "in_scope": false,
+      "question": "How do you implement a binary search tree in C++?",
+      "answer": "I cannot find the answer to this question in the provided textbook material.",
+      "evidence_found": false,
+      "is_grounded": false,
+      "behavior_ok": true,
+      "has_inline_citation": false,
+      "keyword_hit_rate": null,
+      "keywords_matched": [],
+      "keywords_expected": [],
+      "retrieved_pages": [
+        2,
+        11,
+        15,
+        17
+      ],
+      "expected_pages": [],
+      "expected_page_hit": null,
+      "top_similarity": 0.227,
+      "retrieved_count": 5,
+      "retrieval_ms": 1.6,
+      "generation_ms": 9770.815,
+      "total_ms": 9783.7,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 17,
+          "chunk_id": "5a68482044e29349fd8ec77eab32e7c7cd2df415bc203edd3bf7668084e8492b",
+          "excerpt": "8.16. EXERCISES 107 the end when the user enters \u201cdone\u201d. Write the program to store the numbers the user enters in a list and use the max() and min() functions to compute the maximum and minimum..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "e4e00010dcdefd3638b444ee08d56f5589bd768868b0052b5bd022104a13f516",
+          "excerpt": "92 CHAPTER 8. LISTS 8.2 Lists are mutable The syntax for accessing the elements of a list is the same as for accessing the characters of a string: the bracket operator. The expression inside the..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 2,
+          "chunk_id": "1f1799048220a327cca13813dee11730792255efc4729a6fbbd306a4d9ed8c67",
+          "excerpt": "True >>> /quotesingle.ts1Brie/quotesingle.ts1 in cheeses False 8.3 Traversing a list The most common way to traverse the elements of a list is with a for loop. The syntax is the same as for..."
+        }
+      ]
+    },
+    {
+      "id": "OOS3",
+      "section": "Out-of-scope",
+      "in_scope": false,
+      "question": "What causes photosynthesis in plants?",
+      "answer": "I cannot find the answer to this question in the provided textbook material.",
+      "evidence_found": false,
+      "is_grounded": false,
+      "behavior_ok": true,
+      "has_inline_citation": false,
+      "keyword_hit_rate": null,
+      "keywords_matched": [],
+      "keywords_expected": [],
+      "retrieved_pages": [
+        11,
+        14,
+        16,
+        17
+      ],
+      "expected_pages": [],
+      "expected_page_hit": null,
+      "top_similarity": 0.103,
+      "retrieved_count": 5,
+      "retrieval_ms": 3.2,
+      "generation_ms": 8575.482,
+      "total_ms": 8587.6,
+      "citations": [
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 11,
+          "chunk_id": "13ff5cb382ef27c943e0baf88381720636a2b97cbe455efffcf7b4bbf40f90d0",
+          "excerpt": "it, removing the \ufb01rst and last elements, and returns None. Then write a function called middle that takes a list and returns a new list that contains all but the \ufb01rst and last elements."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 16,
+          "chunk_id": "0e57edeb079dffde7d5ace73ca201b9f05f7a64c31c8004672be8e28d7637a8b",
+          "excerpt": "louis@media.berkeley.edu zqian@umich.edu [...some output removed...] ray@media.berkeley.edu cwen@iupui.edu cwen@iupui.edu cwen@iupui.edu There were 27 lines in the file with From as the first word..."
+        },
+        {
+          "source_file": "chapter8_lists.pdf",
+          "page_number": 14,
+          "chunk_id": "80c47d801655a341fb33db50fb5eb8f241ea460bf886586aa938a06b4d35652e",
+          "excerpt": "104 CHAPTER 8. LISTS for line in fhand: words = line.split() print(/quotesingle.ts1Debug:/quotesingle.ts1, words) if words[0] != /quotesingle.ts1From/quotesingle.ts1 : continue print(words[2])..."
+        }
+      ]
+    }
+  ]
+}

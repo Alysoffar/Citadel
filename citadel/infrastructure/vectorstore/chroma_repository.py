@@ -36,6 +36,7 @@ class ChromaRepository(VectorRepository):
             collection_name=self._collection_name,
             embedding_function=self._embedder.langchain_embeddings,
             persist_directory=self._persist_dir,
+            collection_metadata={"hnsw:space": "cosine"},
         )
         logger.info(
             "ChromaRepository initialised  "
@@ -157,6 +158,7 @@ class ChromaRepository(VectorRepository):
             collection_name=self._collection_name,
             embedding_function=self._embedder.langchain_embeddings,
             persist_directory=self._persist_dir,
+            collection_metadata={"hnsw:space": "cosine"},
         )
 
     def delete_documents(self, document_id: str) -> int:

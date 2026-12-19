@@ -34,7 +34,7 @@ Create a `.env` file:
 GROQ_API_KEY=your_groq_api_key_here
 HF_TOKEN=your_huggingface_read_token
 HF_HOME=.hf_cache
-GROQ_MODEL=qwen/qwen3-32b
+GROQ_MODEL=qwen/qwen3.8-27b
 LOCAL_EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 CHROMA_PERSIST_DIR=chroma_db
 CHROMA_COLLECTION_NAME=citadel_local_minilm
@@ -111,7 +111,7 @@ From the sidebar, select any combination of checked documents and click:
   "pipeline": "ready",
   "database": "ready",
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
-  "generation_model": "qwen/qwen3-32b",
+  "generation_model": "qwen/qwen3.8-27b",
   "total_chunks": 1847
 }
 ```

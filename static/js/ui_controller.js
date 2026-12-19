@@ -619,7 +619,8 @@ function renderChat() {
           ${msg.latency_ms ? `<span class="latency-badge" title="Generation latency">${Math.round(msg.latency_ms)}ms</span>` : ""}
           <button class="bookmark-btn" title="Save this thought">Save note</button>
         </div>
-        <div class="entry-body">${formatFriendlyText(msg.text)}</div>`;
+        <div class="entry-body">${formatFriendlyText(msg.text)}</div>
+        ${renderCitationsHTML(msg.citations)}`;
 
       const saveBtn = card.querySelector(".bookmark-btn");
       saveBtn.addEventListener("click", async () => {
@@ -677,6 +678,41 @@ function renderNotes() {
 }
 
 // ─── Format text ─────────────────────────────────────────────────────────────
+
+function escapeHTML(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function renderCitationsHTML(citations) {
+  if (!Array.isArray(citations) || citations.length === 0) return "";
+  const items = citations
+    .map((c, idx) => {
+      const source = escapeHTML(c.source_file || "Unknown source");
+      const page = c.page_number != null ? `Page ${escapeHTML(c.page_number)}` : "Page N/A";
+      const excerpt = escapeHTML(c.excerpt || "");
+      return `
+        <div class="citation-card">
+          <div class="citation-header">
+            <span class="citation-index">[${idx + 1}]</span>
+            <span class="citation-source">${source}</span>
+            <span class="citation-page">${page}</span>
+          </div>
+          ${excerpt ? `<div class="citation-excerpt">${excerpt}</div>` : ""}
+        </div>`;
+    })
+    .join("");
+  const label = citations.length === 1 ? "1 supporting reference" : `${citations.length} supporting references`;
+  return `
+    <details class="citations-section">
+      <summary class="citations-summary">${label}</summary>
+      <div class="citations-list">${items}</div>
+    </details>`;
+}
 
 function formatFriendlyText(text) {
   return (text || "")

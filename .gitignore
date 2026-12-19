@@ -47,7 +47,10 @@ chroma_db/
 Thumbs.db
 *.swp
 *.swo
-data/
+data/*
+!data/textbooks/
+data/textbooks/*
+!data/textbooks/chapter8_lists.pdf
 .hf_cache/
 citadel/domain/__pycache__/interfaces.cpython-314.pyc
 citadel/domain/__pycache__/models.cpython-314.pyc

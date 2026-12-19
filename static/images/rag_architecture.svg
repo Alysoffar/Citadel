@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 624" width="100%" role="img" aria-label="Citadel RAG Pipeline Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#131C31"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+    <linearGradient id="chromaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#292116"/>
+      <stop offset="100%" stop-color="#1F1912"/>
+    </linearGradient>
+    <linearGradient id="okGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#112A26"/>
+      <stop offset="100%" stop-color="#0E211E"/>
+    </linearGradient>
+    <linearGradient id="refuseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C161D"/>
+      <stop offset="100%" stop-color="#211117"/>
+    </linearGradient>
+
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#F87171"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="1" y="1" width="1118" height="622" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Citadel — End-to-End RAG Pipeline Architecture</text>
+  <text x="36" y="63" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Local CPU Embeddings (MiniLM-L6-v2)  •  Persistent ChromaDB (Cosine Similarity)  •  Groq Grounded LCEL Generation</text>
+
+  <!-- ==================== SWIMLANE 1: INGESTION ==================== -->
+  <rect x="32" y="84" width="1056" height="192" rx="12" fill="#0B1120" fill-opacity="0.55" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="48" y="98" width="276" height="22" rx="6" fill="#0EA5E9" fill-opacity="0.14"/>
+  <text x="58" y="113" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#38BDF8">STAGE 1  •  DOCUMENT INGESTION PIPELINE</text>
+
+  <!-- Node 1: PDF Upload -->
+  <g transform="translate(52, 134)">
+    <rect width="172" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="66" height="18" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#38BDF8">1. INPUT</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Textbook PDF</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">chapter8_lists.pdf</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Web UI / CLI upload</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="224" y1="195" x2="257" y2="195" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node 2: PyPDFLoader -->
+  <g transform="translate(263, 134)">
+    <rect width="172" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="80" height="18" rx="4" fill="#818CF8" fill-opacity="0.18"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#A5B4FC">2. EXTRACT</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">PyPDFLoader</text>
+    <text x="14" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Per-page text parser</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Chapter &amp; page tags</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="435" y1="195" x2="468" y2="195" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node 3: Text Splitter -->
+  <g transform="translate(474, 134)">
+    <rect width="172" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="72" height="18" rx="4" fill="#A78BFA" fill-opacity="0.18"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#C4B5FD">3. CHUNK</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Text Splitter</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">chunk_size = 1500</text>
+    <text x="14" y="98" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">overlap = 200</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="646" y1="195" x2="679" y2="195" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node 4: LocalEmbedder -->
+  <g transform="translate(685, 134)">
+    <rect width="172" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="102" height="18" rx="4" fill="#10B981" fill-opacity="0.18"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#34D399">4. EMBED (CPU)</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">LocalEmbedder</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">all-MiniLM-L6-v2</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Normalized vectors</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="857" y1="195" x2="890" y2="195" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Node 5: ChromaDB -->
+  <g transform="translate(896, 134)">
+    <rect width="172" height="122" rx="10" fill="url(#chromaGrad)" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect x="12" y="12" width="96" height="18" rx="4" fill="#F59E0B" fill-opacity="0.2"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#FBBF24">5. VECTOR DB</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">ChromaDB</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">space = cosine</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Persistent HNSW index</text>
+  </g>
+
+  <!-- ==================== VECTOR INDEX BRIDGE ==================== -->
+  <path d="M 982 256 L 982 304 L 534 304 L 534 390" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowAmber)"/>
+  <rect x="676" y="292" width="184" height="24" rx="12" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="768" y="308" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#FBBF24">PERSISTENT VECTOR INDEX</text>
+
+  <!-- ==================== SWIMLANE 2: QUERY & GENERATION ==================== -->
+  <rect x="32" y="332" width="1056" height="244" rx="12" fill="#0B1120" fill-opacity="0.55" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="48" y="346" width="322" height="22" rx="6" fill="#10B981" fill-opacity="0.14"/>
+  <text x="58" y="361" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#34D399">STAGE 2  •  ONLINE RETRIEVAL &amp; GENERATION</text>
+
+  <!-- Node Q1: Student Question -->
+  <g transform="translate(52, 396)">
+    <rect width="160" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="60" height="18" rx="4" fill="#38BDF8" fill-opacity="0.16"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#38BDF8">1. ASK</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Student Query</text>
+    <text x="14" y="77" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Chat interface</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Checked sources</text>
+  </g>
+
+  <!-- Arrow Q1 -> Q2 -->
+  <line x1="212" y1="457" x2="240" y2="457" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node Q2: Query Embedder -->
+  <g transform="translate(246, 396)">
+    <rect width="168" height="122" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <rect x="12" y="12" width="76" height="18" rx="4" fill="#10B981" fill-opacity="0.18"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#34D399">2. EMBED</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">LocalEmbedder</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">all-MiniLM-L6-v2</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">LRU query cache</text>
+  </g>
+
+  <!-- Arrow Q2 -> Q3 -->
+  <line x1="414" y1="457" x2="442" y2="457" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node Q3: Top-K Similarity Search -->
+  <g transform="translate(448, 396)">
+    <rect width="172" height="122" rx="10" fill="url(#chromaGrad)" stroke="#F59E0B" stroke-width="1.6"/>
+    <rect x="12" y="12" width="88" height="18" rx="4" fill="#F59E0B" fill-opacity="0.2"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#FBBF24">3. RETRIEVE</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Top-K Search</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">top_k = 5 chunks</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Doc &amp; chapter filter</text>
+  </g>
+
+  <!-- Arrow Q3 -> Q4 -->
+  <line x1="620" y1="457" x2="648" y2="457" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Node Q4: Similarity Gate + Groq LLM -->
+  <g transform="translate(654, 396)">
+    <rect width="176" height="122" rx="10" fill="url(#cardGrad)" stroke="#64748B" stroke-width="1.6"/>
+    <rect x="12" y="12" width="92" height="18" rx="4" fill="#F472B6" fill-opacity="0.18"/>
+    <text x="20" y="25" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#F472B6">4. GENERATE</text>
+    <text x="14" y="54" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Groq LLM (LCEL)</text>
+    <text x="14" y="77" font-family="Consolas, Menlo, monospace" font-size="11" fill="#CBD5E1">qwen/qwen3.8-27b</text>
+    <text x="14" y="98" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">sim &gt;= 0.25 • temp 0.1</text>
+  </g>
+
+  <!-- Branch Arrows from Q4 to Outputs -->
+  <path d="M 830 436 L 852 436 L 852 412 L 870 412" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <path d="M 830 478 L 852 478 L 852 516 L 870 516" fill="none" stroke="#F87171" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <!-- Output 1: Grounded Answer -->
+  <g transform="translate(876, 368)">
+    <rect width="192" height="88" rx="10" fill="url(#okGrad)" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="12" y="10" width="128" height="18" rx="4" fill="#10B981" fill-opacity="0.22"/>
+    <text x="20" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#34D399">EVIDENCE FOUND</text>
+    <text x="14" y="50" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Grounded Answer</text>
+    <text x="14" y="71" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">[Source, Page] + cards</text>
+  </g>
+
+  <!-- Output 2: Strict Refusal -->
+  <g transform="translate(876, 472)">
+    <rect width="192" height="88" rx="10" fill="url(#refuseGrad)" stroke="#EF4444" stroke-width="1.6"/>
+    <rect x="12" y="10" width="132" height="18" rx="4" fill="#EF4444" fill-opacity="0.22"/>
+    <text x="20" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#F87171">NO EVIDENCE (&lt; 0.25)</text>
+    <text x="14" y="50" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Strict Refusal</text>
+    <text x="14" y="71" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">No unsupported claims</text>
+  </g>
+
+  <!-- Footer: SQLite Persistence -->
+  <rect x="32" y="588" width="1056" height="24" rx="6" fill="#1E293B" fill-opacity="0.65"/>
+  <text x="560" y="604" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Persistence Layer — SQLite (citadel.db) stores document registry, ingestion job states, notebook sessions, chat history &amp; saved notes</text>
+</svg>
